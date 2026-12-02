@@ -22,7 +22,7 @@
   <a href="https://leetcode.com/u/arunkumar235/">
     <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
   </a>
-  <a href="https://drive.google.com/file/d/15ixPWii9tEs2TbAE0Smp8cIX9nv-Q2ct/view?usp=sharing">
+  <a href="https://drive.google.com/file/d/1C9exwr-gODhv9toPLlOtqW8XuladhJXx/view?usp=sharing">
     <img src="https://img.shields.io/badge/Resume-0EBC5F?style=for-the-badge&logo=googledrive&logoColor=white" />
   </a>
   <a href="https://arunkumar0203.hashnode.dev/">
